@@ -10,18 +10,6 @@
 - **Username**: `root`
 - **Password**: `NONE`
 
-## Firmware Download
-
-- [Releases](https://github.com/apoiston/builder/releases)
-
-## Package Download
-
-- [packages](https://initpackages.pages.dev/)
-
-- [extra](https://initextra.pages.dev/)
-
-- [kmods](https://initkmods.pages.dev/)
-
 ## Common Commands
 
 ```shell
