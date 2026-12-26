@@ -1,0 +1,2416 @@
+Package: apk-mbedtls
+Version: 3.0.10_git20261208-r1
+Depends: libc, libmbedtls21, libuclient20201210, zlib
+Provides: apk=3.0.10_git20261208-r1, apk-mbedtls-any
+Source: feeds/base/system/apk
+License: GPL-2.0-only
+Section: base
+URL: https://gitlab.alpinelinux.org/alpine/apk-tools.git
+Maintainer: Paul Spooren <mail@aparcar.org>
+Architecture: x86_64
+Installed-Size: 325323
+Description: apk package manager (mbedtls)
+
+Package: attr
+Version: 2.6.0-r1
+Depends: libattr, libc
+Provides: attr-any
+Source: feeds/packages/utils/attr
+License: GPL-2.0-or-later
+Section: utils
+URL: https://savannah.nongnu.org/projects/attr
+CPE-ID: cpe:/a:attr_project:attr
+Maintainer: Maxim Storchak <m.storchak@gmail.com>
+Architecture: x86_64
+Installed-Size: 44407
+Description: Extended attributes support This package provides xattr manipulation utilities - attr - getfattr - setfattr
+
+Package: base-files
+Version: 1738~b1a5dd519a
+Depends: busybox, fstools, fwtool, jsonfilter, libc, netifd, openwrt-keyring, procd, procd-seccomp, ucode, ucode-mod-digest, ucode-mod-fs, usign
+Provides: base-files-any
+Source: feeds/base/base-files
+License: GPL-2.0
+Section: base
+URL: https://openwrt.org/
+Architecture: x86_64
+Installed-Size: 198724
+Description: This package contains a base filesystem and system scripts for OpenWrt.
+
+Package: bash
+Version: 5.3-r5
+Depends: libc, libncurses6, libreadline8
+Provides: bash-any
+Source: feeds/packages/utils/bash
+License: GPL-3.0-or-later
+Section: utils
+URL: https://www.gnu.org/software/bash/
+CPE-ID: cpe:/a:gnu:bash
+Maintainer: Wei-Ting Yang <williamatcg@gmail.com>
+Architecture: x86_64
+Installed-Size: 1346438
+Description: Bash is an sh-compatible command language interpreter that executes commands read from the standard input or from a file. Bash also incorporates useful features from the Korn and C shells (ksh and csh).
+
+Package: block-mount
+Version: 2026.11.28~b5f65a44-r1
+Depends: libblobmsg-json20261127, libc, libjson-c5, libubox20261127, libuci20250120, ubox
+Provides: block-mount-any
+Source: feeds/base/system/fstools
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: x86_64
+Installed-Size: 54709
+Description: Block device mounting and checking
+
+Package: bnx2-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: bnx2-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.bnx2
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 215355
+Description: Broadcom BCM5706/5708/5709/5716 firmware
+
+Package: busybox
+Version: 1.38.0-r8
+Depends: libc
+Provides: busybox-any
+Source: feeds/base/utils/busybox
+License: GPL-2.0
+Section: base
+URL: https://busybox.net/
+CPE-ID: cpe:/a:busybox:busybox
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 488133
+Description: The Swiss Army Knife of embedded Linux. It slices, it dices, it makes Julian Fries.
+
+Package: ca-bundle
+Version: 20261130-r1
+Depends: libc
+Provides: ca-bundle-any, ca-certificates-any, ca-certs
+Source: feeds/base/system/ca-certificates
+License: GPL-2.0-or-later MPL-2.0
+Section: base
+Architecture: all
+Installed-Size: 178726
+Description: System CA certificates as a bundle
+
+Package: ca-certificates
+Version: 20261130-r1
+Depends: libc
+Provides: ca-certificates-any, ca-certs
+Source: feeds/base/system/ca-certificates
+License: GPL-2.0-or-later MPL-2.0
+Section: base
+Architecture: all
+Installed-Size: 187261
+Description: System CA certificates
+
+Package: cgi-io
+Version: 2026.07.21~31cb3c89-r1
+Depends: libc, libubox20261127, libubus20261123
+Provides: cgi-io-any
+Source: feeds/packages/net/cgi-io
+License: GPL-2.0-or-later
+Section: net
+Maintainer: John Crispin <blogic@openwrt.org>
+Architecture: x86_64
+Installed-Size: 18652
+Description: This package contains an cgi utility that is useful for up/downloading files
+
+Package: curl
+Version: 8.24.0-r1
+Depends: libc, libcurl4
+Provides: curl-any
+Source: feeds/packages/net/curl
+License: MIT
+Section: net
+URL: https://curl.se/
+CPE-ID: cpe:/a:haxx:libcurl
+Architecture: x86_64
+Installed-Size: 195818
+Description: A client-side URL transfer utility
+
+Package: dnsmasq-full
+Version: 2.93-r28
+Depends: libc, libnetfilter-conntrack3, libnettle8, libubus20261123, nftables-json
+Provides: dnsmasq=2.93-r28, dnsmasq-full-any
+Source: feeds/base/network/services/dnsmasq
+License: GPL-2.0
+Section: net
+URL: http://www.thekelleys.org.uk/dnsmasq/
+CPE-ID: cpe:/a:thekelleys:dnsmasq
+Architecture: x86_64
+Installed-Size: 582818
+Description: It is intended to provide coupled DNS and DHCP service to a LAN. This is a fully configurable variant with DHCPv4, DHCPv6, DNSSEC, Authoritative DNS and nftset, Conntrack support & NO_ID enabled by default.
+
+Package: dropbear
+Version: 2026.95-r2
+Depends: libc
+Provides: dropbear-any
+Source: feeds/base/network/services/dropbear
+License: MIT
+Section: net
+URL: https://matt.ucc.asn.au/dropbear/
+CPE-ID: cpe:/a:dropbear_ssh_project:dropbear_ssh
+Architecture: x86_64
+Installed-Size: 349724
+Description: A small SSH2 server/client designed for small memory environments.
+
+Package: dufs
+Version: 0.49.0-r1
+Depends: libc, liblzma, libstd-rust468957af6edcf14e496764cfa3e04bc5d2b74317ca5332e1ae9e2a13e7daa750
+Provides: dufs-any
+Source: feeds/packages/net/dufs
+License: Apache-2.0 MIT
+Section: net
+URL: https://github.com/sigoden/dufs
+Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
+Architecture: x86_64
+Installed-Size: 3060358
+Description: Dufs is a distinctive utility file server that supports static serving, uploading, searching, accessing control, webdav...
+
+Package: e2fsprogs
+Version: 1.47.4-r1
+Depends: libc, libe2p2, libext2fs2, libuuid1
+Provides: e2fsprogs-any
+Source: feeds/base/utils/e2fsprogs
+License: GPL-2.0
+Section: utils
+URL: https://e2fsprogs.sourceforge.net/
+CPE-ID: cpe:/a:e2fsprogs_project:e2fsprogs
+Architecture: x86_64
+Installed-Size: 487714
+Description: This package contains essential ext2 filesystem utilities which consists of e2fsck, mke2fs and most of the other core ext2 filesystem utilities.
+
+Package: firewall4
+Version: 2026.12.23~59a9db83-r1
+Depends: kmod-nft-core, kmod-nft-fib, kmod-nft-nat, kmod-nft-offload, libc, nftables-json, ucode>=2022.03.22, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci
+Provides: firewall4-any, uci-firewall=2026.12.23~59a9db83-r1
+Source: feeds/base/network/config/firewall4
+License: ISC
+Section: net
+Architecture: x86_64
+Installed-Size: 151227
+Description: This package provides an nftables-based implementation of the UCI firewall sharing the same configuration format.
+
+Package: fstools
+Version: 2026.11.28~b5f65a44-r1
+Depends: libc, ubox
+Provides: fstools-any
+Source: feeds/base/system/fstools
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: x86_64
+Installed-Size: 43264
+Description: OpenWrt filesystem tools
+
+Package: fwtool
+Version: 2025.10.03~04cd252e-r1
+Depends: libc
+Provides: fwtool-any
+Source: feeds/base/system/fwtool
+License: GPL-2.0
+Section: utils
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 9092
+Description: Utility for appending and extracting firmware metadata and signatures
+
+Package: getrandom
+Version: 2026.12.12~e3465c53-r1
+Depends: libc
+Provides: getrandom-any
+Source: feeds/base/system/ubox
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: x86_64
+Installed-Size: 3267
+Description: OpenWrt getrandom system helper
+
+Package: glib2-core
+Version: 2.90.3-r1
+Depends: libattr, libc, libpcre2
+Provides: glib2-core-any
+Source: feeds/packages/libs/glib2
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://www.gtk.org/
+CPE-ID: cpe:/a:gnome:glib
+Maintainer: Peter Wagner <tripolar@gmx.at>
+Architecture: x86_64
+Installed-Size: 1402243
+Description: Common code and core library for GLib library of C routines
+
+Package: glib2-gmodule
+Version: 2.90.3-r1
+Depends: glib2-core, libc
+Provides: glib2-gmodule-any
+Source: feeds/packages/libs/glib2
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://www.gtk.org/
+CPE-ID: cpe:/a:gnome:glib
+Maintainer: Peter Wagner <tripolar@gmx.at>
+Architecture: x86_64
+Installed-Size: 11100
+Description: GLib library module functions
+
+Package: glib2-gobject
+Version: 2.90.3-r1
+Depends: glib2-core, libc, libffi
+Provides: glib2-gobject-any
+Source: feeds/packages/libs/glib2
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://www.gtk.org/
+CPE-ID: cpe:/a:gnome:glib
+Maintainer: Peter Wagner <tripolar@gmx.at>
+Architecture: x86_64
+Installed-Size: 372516
+Description: GLib library object functions
+
+Package: glib2-gthread
+Version: 2.90.3-r1
+Depends: glib2-core, libc
+Provides: glib2-gthread-any
+Source: feeds/packages/libs/glib2
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://www.gtk.org/
+CPE-ID: cpe:/a:gnome:glib
+Maintainer: Peter Wagner <tripolar@gmx.at>
+Architecture: x86_64
+Installed-Size: 2644
+Description: GLib library thread functions
+
+Package: grub2
+Version: 2.12-r2
+Depends: libc
+Provides: grub2-any
+Source: feeds/base/boot/grub2
+License: GPL-3.0-or-later
+Section: boot
+URL: https://www.gnu.org/software/grub/
+CPE-ID: cpe:/a:gnu:grub2
+Architecture: x86_64
+Installed-Size: 1
+Description: GRand Unified Bootloader (pc)
+
+Package: grub2-bios-setup
+Version: 2.12-r2
+Depends: libc
+Provides: grub2-bios-setup-any
+Source: feeds/base/boot/grub2
+License: GPL-3.0-or-later
+Section: utils
+URL: https://www.gnu.org/software/grub/
+CPE-ID: cpe:/a:gnu:grub2
+Architecture: x86_64
+Installed-Size: 982081
+Description: Set up images to bootable.
+
+Package: grub2-efi
+Version: 2.12-r2
+Depends: libc
+Provides: grub2-efi-any
+Source: feeds/base/boot/grub2
+License: GPL-3.0-or-later
+Section: boot
+URL: https://www.gnu.org/software/grub/
+CPE-ID: cpe:/a:gnu:grub2
+Architecture: x86_64
+Installed-Size: 1
+Description: GRand Unified Bootloader (efi)
+
+Package: htop
+Version: 3.5.3-r1
+Depends: libc, libncurses6
+Provides: htop-any
+Source: feeds/packages/admin/htop
+License: GPL-2.0-or-later
+Section: admin
+URL: https://hisham.hm/htop/
+CPE-ID: cpe:/a:htop:htop
+Maintainer: Etienne CHAMPETIER <champetier.etienne@gmail.com>
+Architecture: x86_64
+Installed-Size: 354262
+Description: Htop is an ncursed-based process viewer similar to top, but it allows to scroll the list vertically and horizontally to see all processes and their full command lines.
+
+Package: i915-firmware-dmc
+Version: 20261124-r7
+Depends: libc
+Provides: i915-firmware-dmc-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENSE.i915
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 1188275
+Description: Intel I915 DMC firmware
+
+Package: ip-full
+Version: 7.3.0-r1
+Depends: libbpf1, libc, libnl-tiny1
+Provides: ip=7.3.0-r1, ip-full-any
+Source: feeds/base/network/utils/iproute2
+License: GPL-2.0
+Section: net
+URL: https://wiki.linuxfoundation.org/networking/iproute2
+CPE-ID: cpe:/a:iproute2_project:iproute2
+Maintainer: Russell Senior <russell@personaltelco.net>
+Architecture: x86_64
+Installed-Size: 713726
+Description: Routing control utility (full)
+
+Package: jansson4
+Version: 2.15.1-r1
+Depends: libc
+Provides: jansson, jansson-any
+Source: feeds/base/libs/jansson
+License: MIT
+Section: libs
+URL: https://github.com/akheron/jansson
+ABIVersion: 4
+CPE-ID: cpe:/a:jansson_project:jansson
+Architecture: x86_64
+Installed-Size: 85575
+Description: Jansson is a C library for encoding, decoding and manipulating JSON data
+
+Package: jshn
+Version: 2026.11.27~18441876-r1
+Depends: libblobmsg-json20261127, libc, libjson-c5, libubox20261127
+Provides: jshn-any
+Source: feeds/base/libs/libubox
+License: ISC
+Section: utils
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 18290
+Description: Library for parsing and generating JSON from shell scripts
+
+Package: jsonfilter
+Version: 2026.03.16~b9034210-r1
+Depends: libc, libjson-c5, libubox20261127
+Provides: jsonfilter-any
+Source: feeds/base/utils/jsonfilter
+License: ISC
+Section: base
+URL: https://git.openwrt.org/project/jsonpath.git
+Architecture: x86_64
+Installed-Size: 20444
+Description: OpenWrt JSON filter utility
+
+Package: kernel
+Version: 7.3.11~13ecd949ea2d3ad2d17d42eeb86560d8-r1
+Depends: libc
+Provides: kernel-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: sys
+URL: https://www.kernel.org/
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: x86_64
+Installed-Size: 144407
+Description: Virtual kernel package
+
+Package: libacl
+Version: 2.4.0-r1
+Depends: libc
+Provides: libacl-any
+Source: feeds/packages/utils/acl
+License: LGPL-2.1 GPL-2.0
+Section: libs
+URL: https://savannah.nongnu.org/projects/acl
+CPE-ID: cpe:/a:acl_project:acl
+Maintainer: Maxim Storchak <m.storchak@gmail.com>
+Architecture: x86_64
+Installed-Size: 38580
+Description: Access control list support This package provides libacl
+
+Package: libattr
+Version: 2.6.0-r1
+Depends: libc
+Provides: libattr-any
+Source: feeds/packages/utils/attr
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://savannah.nongnu.org/projects/attr
+CPE-ID: cpe:/a:attr_project:attr
+Maintainer: Maxim Storchak <m.storchak@gmail.com>
+Architecture: x86_64
+Installed-Size: 16715
+Description: Extended attributes support This package provides libattr
+
+Package: libblkid1
+Version: 2.42.4-r1
+Depends: libc, libuuid1
+Provides: libblkid, libblkid-any
+Source: feeds/base/utils/util-linux
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+ABIVersion: 1
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: x86_64
+Installed-Size: 385290
+Description: The libblkid library is used to identify block devices (disks) as to their content (e.g. filesystem type, partitions) as well as extracting additional information such as filesystem labels/volume names, partitions, unique identifiers/serial numbers...
+
+Package: libblobmsg-json20261127
+Version: 2026.11.27~18441876-r1
+Depends: libc, libjson-c5, libubox20261127
+Provides: libblobmsg-json, libblobmsg-json-any
+Source: feeds/base/libs/libubox
+License: ISC
+Section: libs
+ABIVersion: 20261127
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 7985
+Description: blobmsg <-> json conversion library
+
+Package: libbpf1
+Version: 1.8.0-r1
+Depends: libc, libelf1
+Provides: libbpf, libbpf-any
+Source: feeds/base/libs/libbpf
+License: LGPL-2.1 OR BSD-2-Clause
+Section: libs
+URL: https://www.kernel.org
+ABIVersion: 1
+CPE-ID: cpe:/a:libbpf_project:libbpf
+Maintainer: Tony Ambardar <itugrok@yahoo.com>
+Architecture: x86_64
+Installed-Size: 482270
+Description: libbpf is a library for loading eBPF programs and reading and manipulating eBPF objects from user-space.
+
+Package: libc
+Version: 1.2.6-r5
+Depends: libgcc1
+Provides: libc-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://www.musl-libc.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 545847
+Description: C library
+
+Package: libcap
+Version: 2.78-r1
+Depends: libc
+Provides: libcap-any
+Source: feeds/base/libs/libcap
+License: GPL-2.0-only
+Section: libs
+URL: https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/
+CPE-ID: cpe:/a:libcap_project:libcap
+Maintainer: Paul Wassi <p.wassi@gmx.at>
+Architecture: x86_64
+Installed-Size: 38112
+Description: Linux capabilities library library
+
+Package: libcomerr0
+Version: 1.47.4-r1
+Depends: libc, libuuid1
+Provides: libcomerr, libcomerr-any
+Source: feeds/base/utils/e2fsprogs
+License: GPL-2.0
+Section: libs
+URL: https://e2fsprogs.sourceforge.net/
+ABIVersion: 0
+CPE-ID: cpe:/a:e2fsprogs_project:e2fsprogs
+Architecture: x86_64
+Installed-Size: 9732
+Description: This package contains libcom_err, the common error description library bundled with e2fsprogs.
+
+Package: libcurl4
+Version: 8.24.0-r1
+Depends: ca-bundle, libc, libmbedtls21, libnghttp2-14, zlib
+Provides: libcurl, libcurl-any
+Source: feeds/packages/net/curl
+License: MIT
+Section: libs
+URL: https://curl.se/
+ABIVersion: 4
+CPE-ID: cpe:/a:haxx:libcurl
+Architecture: x86_64
+Installed-Size: 706584
+Description: A client-side URL transfer library
+
+Package: libdevmapper
+Version: 1.02.218
+Depends: kmod-dm, libblkid1, libc, libpthread, librt, libuuid1
+Provides: libdevmapper-any
+Source: feeds/packages/utils/lvm2
+License: GPL-2.0 LGPL-2.1
+Section: libs
+URL: https://sourceware.org/dm/
+CPE-ID: cpe:/a:heinz_mauelshagen:lvm2
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: x86_64
+Installed-Size: 460166
+Description: The device-mapper is a component of the 2.6 linux kernel that supports logical volume management. It is required by LVM2 and EVMS.
+
+Package: libdnet
+Version: 1.16.1-r1
+Depends: libc
+Provides: libdnet-any
+Source: feeds/packages/libs/libdnet
+License: BSD-3-Clause
+Section: libs
+URL: https://github.com/ofalk/libdnet
+Maintainer: Luka Perkov <luka@openwrt.org>
+Architecture: x86_64
+Installed-Size: 62600
+Description: libdnet is a library of simplified, portable interface to several low-level networking routines.
+
+Package: libe2p2
+Version: 1.47.4-r1
+Depends: libc, libuuid1
+Provides: libe2p, libe2p-any
+Source: feeds/base/utils/e2fsprogs
+License: GPL-2.0
+Section: libs
+URL: https://e2fsprogs.sourceforge.net/
+ABIVersion: 2
+CPE-ID: cpe:/a:e2fsprogs_project:e2fsprogs
+Architecture: x86_64
+Installed-Size: 31932
+Description: This package contains libe2p, ext2fs userspace programs utility library bundled with e2fsprogs.
+
+Package: libelf1
+Version: 0.197-r2
+Depends: libc, zlib
+Provides: libelf, libelf-any
+Source: feeds/base/libs/elfutils
+License: GPL-2.0-or-later OR LGPL-3.0-or-later
+Section: libs
+URL: https://fedorahosted.org/elfutils/
+ABIVersion: 1
+CPE-ID: cpe:/a:elfutils_project:elfutils
+Maintainer: Luiz Angelo Daros de Luca <luizluca@gmail.com>
+Architecture: x86_64
+Installed-Size: 109702
+Description: ELF manipulation libraries (libelf)
+
+Package: libevent2-core7
+Version: 2.1.13-r1
+Depends: libc
+Provides: libevent2-core, libevent2-core-any
+Source: feeds/base/libs/libevent2
+License: BSD-3-Clause
+Section: libs
+URL: https://libevent.org
+ABIVersion: 7
+CPE-ID: cpe:/a:libevent_project:libevent
+Architecture: x86_64
+Installed-Size: 150852
+Description: The libevent API provides a mechanism to execute a callback function when a specific event occurs on a file descriptor or after a timeout has been reached. Furthermore, libevent also support callbacks due to signals or regular timeouts. libevent is meant to replace the event loop found in event driven network servers. An application just needs to call event_dispatch() and then add or remove events dynamically without having to change the event loop. This package contains the libevent core shared library for the event, buffer & utility functions.
+
+Package: libext2fs2
+Version: 1.47.4-r1
+Depends: libblkid1, libc, libcomerr0, libss2, libuuid1
+Provides: libext2fs, libext2fs-any
+Source: feeds/base/utils/e2fsprogs
+License: GPL-2.0
+Section: libs
+URL: https://e2fsprogs.sourceforge.net/
+ABIVersion: 2
+CPE-ID: cpe:/a:e2fsprogs_project:e2fsprogs
+Architecture: x86_64
+Installed-Size: 450650
+Description: libext2fs is a library which can access ext2, ext3 and ext4 filesystems.
+
+Package: libf2fs11
+Version: 1.17.0-r2
+Depends: libc, libuuid1
+Provides: libf2fs, libf2fs-any
+Source: feeds/base/utils/f2fs-tools
+License: GPL-2.0-only
+Section: libs
+ABIVersion: 11
+CPE-ID: cpe:/a:f2fs-tools_project:f2fs-tools
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 107122
+Description: Library for Flash-Friendly File System (F2FS) tools
+
+Package: libffi
+Version: 3.8.3-r1
+Depends: libc
+Provides: libffi-any
+Source: feeds/base/libs/libffi
+License: MIT
+Section: libs
+URL: https://sourceware.org/libffi/
+CPE-ID: cpe:/a:libffi_project:libffi
+Maintainer: Peter Wagner <tripolar@gmx.at>
+Architecture: x86_64
+Installed-Size: 61518
+Description: The libffi library provides a portable, high level programming interface to various calling conventions. This allows a programmer to call any function specified by a call interface description at run-time. FFI stands for Foreign Function Interface. A foreign function interface is the popular name for the interface that allows code written in one language to call code written in another language. The libffi library really only provides the lowest, machine dependent layer of a fully featured foreign function interface. A layer must exist above libffi that handles type conversions for values passed between the two languages.
+
+Package: libgcc1
+Version: 16.2.0-r5
+Provides: libgcc, libgcc-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: https://gcc.gnu.org/
+ABIVersion: 1
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 114723
+Description: GCC support library
+
+Package: libgmp10
+Version: 6.3.0-r2
+Depends: libc
+Provides: libgmp, libgmp-any
+Source: feeds/base/libs/gmp
+License: GPL-2.0-or-later
+Section: libs
+URL: https://gmplib.org/
+ABIVersion: 10
+CPE-ID: cpe:/a:gmplib:gmp
+Architecture: x86_64
+Installed-Size: 496776
+Description: GMP is a free library for arbitrary precision arithmetic, operating on signed integers, rational numbers, and floating point numbers.
+
+Package: libgnutls
+Version: 3.8.14-r1
+Depends: libc, libgmp10, libnettle8, libtasn1
+Provides: libgnutls-any
+Source: feeds/packages/libs/gnutls
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://gnutls.org/
+CPE-ID: cpe:/a:gnu:gnutls
+Maintainer: Nikos Mavrogiannopoulos <nmav@gnutls.org>
+Architecture: x86_64
+Installed-Size: 2506679
+Description: GnuTLS is a secure communications library implementing the SSL, TLS and DTLS protocols and technologies around them. It provides a simple C language application programming interface (API) to access the secure communications protocols as well as APIs to parse and write X.509, PKCS12, OpenPGP and other required structures. It is aimed to be portable and efficient with focus on security and interoperability. This package contains the GnuTLS shared library, needed by other programs.
+
+Package: libiwinfo-data
+Version: 2026.12.16~fddb8642-r1
+Depends: libc
+Provides: libiwinfo-data-any
+Source: feeds/base/network/utils/iwinfo
+License: GPL-2.0
+Section: opt
+Architecture: x86_64
+Installed-Size: 19109
+Description: libiwinfo Lua binding
+
+Package: libiwinfo20230701
+Version: 2026.12.16~fddb8642-r1
+Depends: libc, libiwinfo-data, libnl-tiny1, libubus20261123, libuci20250120
+Provides: libiwinfo, libiwinfo-any
+Source: feeds/base/network/utils/iwinfo
+License: GPL-2.0
+Section: libs
+ABIVersion: 20230701
+Architecture: x86_64
+Installed-Size: 75510
+Description: Wireless information library with simplified API for nl80211 and wext driver interfaces.
+
+Package: libjson-c5
+Version: 0.19-r3
+Depends: libc
+Provides: libjson-c, libjson-c-any
+Source: feeds/base/libs/libjson-c
+License: MIT
+Section: libs
+URL: https://json-c.github.io/json-c/
+ABIVersion: 5
+CPE-ID: cpe:/a:json-c:json-c
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 71892
+Description: This package contains a library for javascript object notation backends.
+
+Package: libjson-script20261127
+Version: 2026.11.27~18441876-r1
+Depends: libc, libubox20261127
+Provides: libjson-script, libjson-script-any
+Source: feeds/base/libs/libubox
+License: ISC
+Section: utils
+ABIVersion: 20261127
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 10448
+Description: Minimalistic JSON based scripting engine
+
+Package: libkeyutils1
+Version: 1.6.3-r2
+Depends: libc
+Provides: libkeyutils, libkeyutils-any
+Source: feeds/packages/libs/keyutils
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://people.redhat.com/dhowells/keyutils/
+ABIVersion: 1
+CPE-ID: cpe:/a:keyutils_project:keyutils
+Architecture: x86_64
+Installed-Size: 13663
+Description: Key utilities library
+
+Package: liblucihttp-ucode
+Version: 2023.03.15~9b5b683f-r1
+Depends: libc, liblucihttp0, libucode20261009
+Provides: liblucihttp-ucode-any
+Source: feeds/luci/contrib/package/lucihttp
+License: ISC
+Section: libs
+Architecture: x86_64
+Installed-Size: 10251
+Description: ucode binding for the LuCI HTTP utility library
+
+Package: liblucihttp0
+Version: 2023.03.15~9b5b683f-r1
+Depends: libc
+Provides: liblucihttp, liblucihttp-any
+Source: feeds/luci/contrib/package/lucihttp
+License: ISC
+Section: libs
+ABIVersion: 0
+Architecture: x86_64
+Installed-Size: 15038
+Description: LuCI HTTP utility library
+
+Package: liblzma
+Version: 5.8.5-r1
+Depends: libc, libpthread
+Provides: liblzma-any
+Source: feeds/packages/utils/xz
+License: LGPL-2.1-or-later 0BSD
+Section: libs
+URL: https://tukaani.org/xz
+CPE-ID: cpe:/a:tukaani:xz
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: x86_64
+Installed-Size: 211888
+Description: liblzma library from XZ Utils
+
+Package: libmbedtls21
+Version: 3.6.8-r2
+Depends: libc
+Provides: libmbedtls, libmbedtls-any
+Source: feeds/base/libs/mbedtls
+License: GPL-2.0-or-later
+Section: libs
+URL: https://www.trustedfirmware.org/projects/mbed-tls/
+ABIVersion: 21
+CPE-ID: cpe:/a:arm:mbed_tls
+Architecture: x86_64
+Installed-Size: 780876
+Description: The aim of the mbedtls project is to provide a quality, open-source cryptographic library written in C and targeted at embedded systems. This package contains the mbedtls library.
+
+Package: libmnl0
+Version: 1.0.5-r2
+Depends: libc
+Provides: libmnl, libmnl-any
+Source: feeds/base/libs/libmnl
+License: LGPL-2.1+
+Section: libs
+URL: http://www.netfilter.org/projects/libmnl/
+ABIVersion: 0
+CPE-ID: cpe:/a:netfilter:libmnl
+Architecture: x86_64
+Installed-Size: 16726
+Description: libmnl is a minimalistic user-space library oriented to Netlink developers. There are a lot of common tasks in parsing, validating, constructing of both the Netlink header and TLVs that are repetitive and easy to get wrong. This library aims to provide simple helpers that allows you to re-use code and to avoid re-inventing the wheel. The main features of this library are: . * Small: the shared library requires around 30KB for an x86-based computer. . * Simple: this library avoids complexity and elaborated abstractions that tend to hide Netlink details. . * Easy to use: the library simplifies the work for Netlink-wise developers. It provides functions to make socket handling, message building, validating, parsing and sequence tracking, easier. . * Easy to re-use: you can use the library to build your own abstraction layer on top of this library. . * Decoupling: the interdependency of the main bricks that compose the library is reduced, i.e. the library provides many helpers, but the programmer is not forced to use them.
+
+Package: libmount1
+Version: 2.42.4-r1
+Depends: libblkid1, libc
+Provides: libmount, libmount-any
+Source: feeds/base/utils/util-linux
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+ABIVersion: 1
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: x86_64
+Installed-Size: 442826
+Description: The libmount library is used to parse /etc/fstab, /etc/mtab and /proc/self/mountinfo files, manage the mtab file, evaluate mount options...
+
+Package: libmspack
+Version: 0.11_alpha-r1
+Depends: libc
+Provides: libmspack-any
+Source: feeds/packages/libs/libmspack
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://github.com/kyz/libmspack
+Maintainer: Florian Eckert <fe@dev.tdt.de>
+Architecture: x86_64
+Installed-Size: 77570
+Description: The purpose of libmspack is to provide compressors and decompressors, archivers and dearchivers for Microsoft compression formats: CAB, CHM, WIM, LIT, HLP, KWAJ and SZDD. It is also designed to be easily embeddable, stable, robust and resource-efficient.
+
+Package: libncurses6
+Version: 6.6.20260801-r2
+Depends: libc, terminfo
+Provides: libncurses, libncurses-any, libncursesw, libncursesw6=6.6.20260801-r2
+Source: feeds/base/libs/ncurses
+License: MIT
+Section: libs
+URL: https://www.gnu.org/software/ncurses/
+ABIVersion: 6
+CPE-ID: cpe:/a:gnu:ncurses
+Architecture: x86_64
+Installed-Size: 512004
+Description: Terminal handling library (Unicode)
+
+Package: libnetfilter-conntrack3
+Version: 1.1.1-r1
+Depends: kmod-nf-conntrack-netlink, libc, libmnl0, libnfnetlink0
+Provides: libnetfilter-conntrack, libnetfilter-conntrack-any
+Source: feeds/base/libs/libnetfilter-conntrack
+License: GPL-2.0-or-later
+Section: libs
+URL: http://www.netfilter.org/projects/libnetfilter_conntrack/
+ABIVersion: 3
+CPE-ID: cpe:/a:netfilter:libnetfilter_conntrack
+Architecture: x86_64
+Installed-Size: 115454
+Description: libnetfilter_conntrack is a userspace library providing a programming interface (API) to the in-kernel connection tracking state table. The library libnetfilter_conntrack has been previously known as libnfnetlink_conntrack and libctnetlink. This library is currently used by conntrack-tools among many other applications.
+
+Package: libnettle8
+Version: 3.10.2-r1
+Depends: libc, libgmp10
+Provides: libnettle, libnettle-any
+Source: feeds/base/libs/nettle
+License: GPL-2.0-or-later
+Section: libs
+URL: https://www.lysator.liu.se/~nisse/nettle/
+ABIVersion: 8
+CPE-ID: cpe:/a:nettle_project:nettle
+Architecture: x86_64
+Installed-Size: 643464
+Description: GNU crypto library
+
+Package: libnfnetlink0
+Version: 1.0.2-r1
+Depends: libc
+Provides: libnfnetlink, libnfnetlink-any
+Source: feeds/base/libs/libnfnetlink
+License: GPL-2.0+
+Section: libs
+URL: http://netfilter.org/projects/libnfnetlink/
+ABIVersion: 0
+CPE-ID: cpe:/a:netfilter:libnfnetlink
+Architecture: x86_64
+Installed-Size: 24842
+Description: libnfnetlink is is the low-level library for netfilter related kernel/userspace communication. It provides a generic messaging infrastructure for in-kernel netfilter subsystems (such as nfnetlink_log, nfnetlink_queue, nfnetlink_conntrack) and their respective users and/or management tools in userspace.
+
+Package: libnftnl11
+Version: 1.3.2-r1
+Depends: libc, libmnl0
+Provides: libnftnl, libnftnl-any
+Source: feeds/base/libs/libnftnl
+License: GPL-2.0-or-later
+Section: libs
+URL: http://www.netfilter.org/projects/libnftnl
+ABIVersion: 11
+CPE-ID: cpe:/a:netfilter:libnftnl
+Maintainer: Steven Barth <steven@midlink.org>
+Architecture: x86_64
+Installed-Size: 213344
+Description: libnftnl is a userspace library providing a low-level netlink programming interface (API) to the in-kernel nf_tables subsystem.
+
+Package: libnghttp2-14
+Version: 1.70.0-r1
+Depends: libc
+Provides: libnghttp2, libnghttp2-any
+Source: feeds/packages/libs/nghttp2
+License: MIT
+Section: libs
+ABIVersion: -14
+CPE-ID: cpe:/a:nghttp2:nghttp2
+Maintainer: Hans Dedecker <dedeckeh@gmail.com>
+Architecture: x86_64
+Installed-Size: 178273
+Description: HTTP/2 C Library
+
+Package: libnl-cli200
+Version: 3.12.0-r2
+Depends: libc, libnl-genl200, libnl-nf200
+Provides: libnl-cli, libnl-cli-any
+Source: feeds/base/libs/libnl
+License: LGPL-2.1
+Section: libs
+URL: https://www.infradead.org/~tgr/libnl/
+ABIVersion: 200
+CPE-ID: cpe:/a:libnl_project:libnl
+Architecture: x86_64
+Installed-Size: 39853
+Description: CLI Netlink Library Functions
+
+Package: libnl-core200
+Version: 3.12.0-r2
+Depends: libc, libpthread
+Provides: libnl-core, libnl-core-any
+Source: feeds/base/libs/libnl
+License: LGPL-2.1
+Section: libs
+URL: https://www.infradead.org/~tgr/libnl/
+ABIVersion: 200
+CPE-ID: cpe:/a:libnl_project:libnl
+Architecture: x86_64
+Installed-Size: 109349
+Description: Common code for all netlink libraries
+
+Package: libnl-genl200
+Version: 3.12.0-r2
+Depends: libc, libnl-core200
+Provides: libnl-genl, libnl-genl-any
+Source: feeds/base/libs/libnl
+License: LGPL-2.1
+Section: libs
+URL: https://www.infradead.org/~tgr/libnl/
+ABIVersion: 200
+CPE-ID: cpe:/a:libnl_project:libnl
+Architecture: x86_64
+Installed-Size: 20095
+Description: Generic Netlink Library Functions
+
+Package: libnl-nf200
+Version: 3.12.0-r2
+Depends: libc, libnl-route200
+Provides: libnl-nf, libnl-nf-any
+Source: feeds/base/libs/libnl
+License: LGPL-2.1
+Section: libs
+URL: https://www.infradead.org/~tgr/libnl/
+ABIVersion: 200
+CPE-ID: cpe:/a:libnl_project:libnl
+Architecture: x86_64
+Installed-Size: 97163
+Description: Netfilter Netlink Library Functions
+
+Package: libnl-route200
+Version: 3.12.0-r2
+Depends: libc, libnl-core200
+Provides: libnl-route, libnl-route-any
+Source: feeds/base/libs/libnl
+License: LGPL-2.1
+Section: libs
+URL: https://www.infradead.org/~tgr/libnl/
+ABIVersion: 200
+CPE-ID: cpe:/a:libnl_project:libnl
+Architecture: x86_64
+Installed-Size: 581095
+Description: Routing Netlink Library Functions
+
+Package: libnl-tiny1
+Version: 2025.12.02~40493a65-r1
+Depends: libc
+Provides: libnl-tiny, libnl-tiny-any
+Source: feeds/base/libs/libnl-tiny
+License: LGPL-2.1
+Section: libs
+ABIVersion: 1
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 35185
+Description: This package contains a stripped down version of libnl
+
+Package: libnl200
+Version: 3.12.0-r2
+Depends: libc, libnl-cli200, libnl-genl200, libnl-nf200, libnl-route200
+Provides: libnl, libnl-any
+Source: feeds/base/libs/libnl
+License: LGPL-2.1
+Section: libs
+URL: https://www.infradead.org/~tgr/libnl/
+ABIVersion: 200
+CPE-ID: cpe:/a:libnl_project:libnl
+Architecture: x86_64
+Installed-Size: 1
+Description: Socket handling, connection management, sending and receiving of data, message construction and parsing, object caching system, etc.
+
+Package: libopenssl3
+Version: 3.5.10-r1
+Depends: libc
+Provides: libopenssl, libopenssl-any
+Source: feeds/base/libs/openssl
+License: Apache-2.0
+Section: libs
+URL: https://www.openssl.org/
+ABIVersion: 3
+CPE-ID: cpe:/a:openssl:openssl
+Maintainer: Eneas U de Queiroz <cotequeiroz@gmail.com>
+Architecture: x86_64
+Installed-Size: 6943377
+Description: The OpenSSL Project is a collaborative effort to develop a robust, commercial-grade, full-featured, and Open Source toolkit implementing the Transport Layer Security (TLS) protocol as well as a full-strength general-purpose cryptography library. This package contains the OpenSSL shared libraries, needed by other programs.
+
+Package: libparted
+Version: 3.8-r1
+Depends: libblkid1, libc, libuuid1
+Provides: libparted-any
+Source: feeds/packages/utils/parted
+License: GPL-3.0-or-later
+Section: libs
+CPE-ID: cpe:/a:parted_project:parted
+Maintainer: Oskari Rauta <oskari.rauta@gmail.com>
+Architecture: x86_64
+Installed-Size: 581338
+Description: GNU Parted shared library
+
+Package: libpcre2
+Version: 10.50-r1
+Depends: libc
+Provides: libpcre2-any
+Source: feeds/base/libs/pcre2
+License: BSD-3-Clause
+Section: libs
+URL: https://www.pcre.org/
+CPE-ID: cpe:/a:pcre:pcre2
+Maintainer: Shane Peelar <lookatyouhacker@gmail.com>
+Architecture: x86_64
+Installed-Size: 713992
+Description: A Perl Compatible Regular Expression library
+
+Package: libpopt0
+Version: 1.19-r1
+Depends: libc
+Provides: libpopt, libpopt-any
+Source: feeds/base/libs/popt
+License: MIT
+Section: libs
+URL: https://github.com/rpm-software-management/popt
+ABIVersion: 0
+CPE-ID: cpe:/a:popt_project:popt
+Architecture: x86_64
+Installed-Size: 45232
+Description: A command line option parsing library
+
+Package: libpthread
+Version: 1.2.6-r5
+Depends: libgcc1
+Provides: libpthread-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://www.musl-libc.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 1
+Description: POSIX thread library
+
+Package: libreadline8
+Version: 8.3-r1
+Depends: libc, libncursesw6
+Provides: libreadline, libreadline-any
+Source: feeds/base/libs/readline
+License: GPL-3.0-or-later
+Section: libs
+URL: https://tiswww.case.edu/php/chet/readline/rltop.html
+ABIVersion: 8
+CPE-ID: cpe:/a:gnu:readline
+Architecture: x86_64
+Installed-Size: 408181
+Description: The Readline library provides a set of functions for use by applications that allow users to edit command lines as they are typed in. Both Emacs and vi editing modes are available. The Readline library includes additional functions to maintain a list of previously-entered command lines, to recall and perhaps reedit those lines, and perform csh-like history expansion on previous commands.
+
+Package: librt
+Version: 1.2.6-r5
+Depends: libpthread
+Provides: librt-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://www.musl-libc.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 1
+Description: POSIX.1b RealTime extension library
+
+Package: libsmartcols1
+Version: 2.42.4-r1
+Depends: libc, librt
+Provides: libsmartcols, libsmartcols-any
+Source: feeds/base/utils/util-linux
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+ABIVersion: 1
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: x86_64
+Installed-Size: 169430
+Description: The smartcols library is used to print tables and trees in a pretty way.
+
+Package: libsqlite3-0
+Version: 3.55.0-r1
+Depends: libc, libpthread, zlib
+Provides: libsqlite3, libsqlite3-any
+Source: feeds/packages/libs/sqlite3
+License: blessing
+Section: libs
+URL: https://www.sqlite.org/
+ABIVersion: -0
+CPE-ID: cpe:/a:sqlite:sqlite
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: x86_64
+Installed-Size: 1596175
+Description: SQLite is a small C library that implements a self-contained, embeddable, zero-configuration SQL database engine. This package contains the SQLite (v3.x) shared library, used by other programs.
+
+Package: libss2
+Version: 1.47.4-r1
+Depends: libc, libcomerr0
+Provides: libss, libss-any
+Source: feeds/base/utils/e2fsprogs
+License: GPL-2.0
+Section: libs
+URL: https://e2fsprogs.sourceforge.net/
+ABIVersion: 2
+CPE-ID: cpe:/a:e2fsprogs_project:e2fsprogs
+Architecture: x86_64
+Installed-Size: 21671
+Description: This pacakge contains libss, a command-line interface parsing library bundled with e2fsprogs.
+
+Package: libstd-rust468957af6edcf14e496764cfa3e04bc5d2b74317ca5332e1ae9e2a13e7daa750
+Version: 1.99.1-r1
+Depends: libc, libgcc1
+Provides: libstd-rust, libstd-rust-any
+Source: feeds/base/libs/libstd-rust
+License: Apache-2.0 MIT
+Section: libs
+URL: https://www.rust-lang.org/
+ABIVersion: 468957af6edcf14e496764cfa3e04bc5d2b74317ca5332e1ae9e2a13e7daa750
+CPE-ID: cpe:/a:rust-lang:rust
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: x86_64
+Installed-Size: 842108
+Description: The Rust standard library (libstd) for the target architecture. Required at runtime by all dynamically-linked Rust packages.
+
+Package: libstdcpp6
+Version: 16.2.0-r5
+Provides: libstdcpp, libstdcpp-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: https://gcc.gnu.org/
+ABIVersion: 6
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 2073117
+Description: GNU Standard C++ Library v3
+
+Package: libtasn1
+Version: 4.21.0-r1
+Depends: libc
+Provides: libtasn1-any
+Source: feeds/packages/libs/libtasn1
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://www.gnu.org/software/libtasn1/
+CPE-ID: cpe:/a:gnu:libtasn1
+Maintainer: Nikos Mavrogiannopoulos <n.mavrogiannopoulos@gmail.com>
+Architecture: x86_64
+Installed-Size: 77814
+Description: This is a library for Abstract Syntax Notation One (ASN.1) and Distinguish Encoding Rules (DER) manipulation.
+
+Package: libtirpc
+Version: 1.3.8-r1
+Depends: libc, libpthread
+Provides: libtirpc-any
+Source: feeds/packages/libs/libtirpc
+License: BSD-3-Clause
+Section: libs
+URL: http://libtirpc.sourceforge.net/
+CPE-ID: cpe:/a:libtirpc_project:libtirpc
+Architecture: x86_64
+Installed-Size: 161185
+Description: Library TI RPC for RPC bindings
+
+Package: libubox20261127
+Version: 2026.11.27~18441876-r1
+Depends: libc
+Provides: libubox, libubox-any
+Source: feeds/base/libs/libubox
+License: ISC
+Section: libs
+ABIVersion: 20261127
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 56357
+Description: Basic utility library
+
+Package: libubus20261123
+Version: 2026.11.23~faa929a7-r1
+Depends: libc, libubox20261127
+Provides: libubus, libubus-any
+Source: feeds/base/system/ubus
+License: LGPL-2.1
+Section: libs
+ABIVersion: 20261123
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 25001
+Description: OpenWrt RPC client library
+
+Package: libuci20250120
+Version: 2026.03.12~74f6277a-r1
+Depends: libc, libubox20261127
+Provides: libuci, libuci-any
+Source: feeds/base/system/uci
+License: LGPL-2.1
+Section: libs
+ABIVersion: 20250120
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 37920
+Description: C library for the Unified Configuration Interface (UCI)
+
+Package: libuclient20201210
+Version: 2026.12.14~33d346a8-r2
+Depends: libc, libubox20261127
+Provides: libuclient, libuclient-any
+Source: feeds/base/libs/uclient
+License: ISC
+Section: libs
+ABIVersion: 20201210
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 22407
+Description: HTTP/1.1 client library
+
+Package: libucode20261009
+Version: 2026.12.13~fda347dd-r1
+Depends: libc, libjson-c5
+Provides: libucode, libucode-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: libs
+ABIVersion: 20261009
+Architecture: x86_64
+Installed-Size: 166118
+Description: The libucode package provides the shared runtime library for the ucode interpreter.
+
+Package: libudebug
+Version: 2026.09.25~6726e98a
+Depends: libc, libubox20261127, libubus20261123
+Provides: libudebug-any
+Source: feeds/base/libs/udebug
+License: GPL-2.0
+Section: libs
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 9094
+Description: udebug client library
+
+Package: liburing
+Version: 2.14-r1
+Depends: libc
+Provides: liburing-any
+Source: feeds/packages/libs/liburing
+License: MIT
+Section: libs
+URL: https://git.kernel.dk/cgit/liburing
+Maintainer: Christian Lachner <gladiac@gmail.com>
+Architecture: x86_64
+Installed-Size: 21830
+Description: liburing provides helpers to setup and teardown io_uring instances, and also a simplified interface for applications that don't need (or want) to deal with the full kernel side implementation. For more info on io_uring, please see: https://kernel.dk/io_uring.pdf
+
+Package: libustream-mbedtls20201210
+Version: 2026.12.16~56be6cb4-r1
+Depends: libc, libmbedtls21, libubox20261127
+Provides: libustream-mbedtls, libustream-mbedtls-any
+Source: feeds/base/libs/ustream-ssl
+License: ISC
+Section: libs
+ABIVersion: 20201210
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 20511
+Description: ustream SSL Library (mbedtls)
+
+Package: libuuid1
+Version: 2.42.4-r1
+Depends: libc, librt
+Provides: libuuid, libuuid-any
+Source: feeds/base/utils/util-linux
+License: BSD-3-Clause
+Section: libs
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+ABIVersion: 1
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: x86_64
+Installed-Size: 29464
+Description: The UUID library is used to generate unique identifiers for objects that may be accessible beyond the local system. This library generates UUIDs compatible with those created by the Open Software Foundation (OSF) Distributed Computing Environment (DCE) utility.
+
+Package: libwrap
+Version: 7.6-r4
+Depends: libc
+Provides: libwrap-any
+Source: feeds/packages/libs/tcp_wrappers
+License: TCP-wrappers
+Section: libs
+URL: http://ftp.porcupine.org/pub/security/index.html
+CPE-ID: cpe:/a:libwrap_project:libwrap
+Maintainer: Peter Wagner <tripolar@gmx.at>
+Architecture: x86_64
+Installed-Size: 38041
+Description: Security wrapper library for TCP services
+
+Package: libxml2-16
+Version: 2.15.4-r1
+Depends: libc, libpthread, zlib
+Provides: libxml2, libxml2-any
+Source: feeds/base/libs/libxml2
+License: MIT
+Section: libs
+URL: https://gitlab.gnome.org/GNOME/libxml2
+ABIVersion: -16
+CPE-ID: cpe:/a:xmlsoft:libxml2
+Architecture: x86_64
+Installed-Size: 1292830
+Description: A library for manipulating XML and HTML resources.
+
+Package: libxxhash
+Version: 0.8.4-r1
+Depends: libc
+Provides: libxxhash-any
+Source: feeds/packages/utils/xxhash
+License: BSD-2-Clause GPL-2.0-or-later
+Section: libs
+URL: https://xxhash.com/
+Maintainer: Julien Malik <julien.malik@paraiso.me>
+Architecture: x86_64
+Installed-Size: 38860
+Description: xxHash is an Extremely fast Hash algorithm, running at RAM speed limits. It successfully completes the SMHasher test suite which evaluates collision, dispersion and randomness qualities of hash functions. Code is highly portable, and hashes are identical on all platforms (little / big endian). This package contains the shared library.
+
+Package: logd
+Version: 2026.12.12~e3465c53-r1
+Depends: libblobmsg-json20261127, libc, libubox20261127, libubus20261123, libudebug
+Provides: logd-any
+Source: feeds/base/system/ubox
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: x86_64
+Installed-Size: 30845
+Description: OpenWrt system log implementation
+
+Package: lsblk
+Version: 2.42.4-r1
+Depends: libblkid1, libc, libmount1, libncurses6, libsmartcols1
+Provides: lsblk-any
+Source: feeds/base/utils/util-linux
+License: GPL-2.0-or-later
+Section: utils
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: x86_64
+Installed-Size: 238055
+Description: lsblk lists information about all or the specified block devices
+
+Package: luci-app-firewall
+Version: 26.359.57285~39d730b
+Depends: libc, luci-base, uci-firewall
+Provides: luci-app-firewall-any
+Source: feeds/luci/applications/luci-app-firewall
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 78021
+Description: Firewall and port forwarding application
+
+Package: luci-app-package-manager
+Version: 26.359.57285~39d730b
+Depends: libc, luci-base
+Provides: luci-app-opkg=26.359.57285~39d730b, luci-app-package-manager-any
+Source: feeds/luci/applications/luci-app-package-manager
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 35542
+Description: Package management application
+
+Package: luci-base
+Version: 26.359.57285~39d730b
+Depends: cgi-io, libc, liblucihttp-ucode, rpcd, rpcd-mod-file, rpcd-mod-luci, rpcd-mod-ucode, ucode>=2026.02.27, ucode-mod-fs, ucode-mod-html, ucode-mod-log, ucode-mod-ubus, ucode-mod-uci
+Provides: luci-base-any
+Source: feeds/luci/modules/luci-base
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: x86_64
+Installed-Size: 799544
+Description: LuCI core runtime
+
+Package: luci-i18n-base-zh-cn
+Version: 26.359.57285~39d730b
+Depends: libc, luci-base
+Provides: luci-i18n-base-zh-cn-any
+Source: feeds/luci/modules/luci-base
+License: Apache-2.0
+Section: luci
+Architecture: all
+Installed-Size: 166775
+Description: Translation for luci-base - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-firewall-zh-cn
+Version: 26.359.57285~39d730b
+Depends: libc, luci-app-firewall
+Provides: luci-i18n-firewall-zh-cn-any
+Source: feeds/luci/applications/luci-app-firewall
+License: Apache-2.0
+Section: luci
+Architecture: all
+Installed-Size: 19219
+Description: Translation for luci-app-firewall - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-package-manager-zh-cn
+Version: 26.359.57285~39d730b
+Depends: libc, luci-app-package-manager
+Provides: luci-i18n-package-manager-zh-cn-any
+Source: feeds/luci/applications/luci-app-package-manager
+License: Apache-2.0
+Section: luci
+Architecture: all
+Installed-Size: 4045
+Description: Translation for luci-app-package-manager - 简体中文 (Simplified Chinese)
+
+Package: luci-lib-uqr
+Version: 26.359.57285~39d730b
+Depends: libc
+Provides: luci-lib-uqr-any
+Source: feeds/luci/libs/luci-lib-uqr
+License: MIT
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 12758
+Description: µQR - micro QR: SVG QRcode generator JS library
+
+Package: luci-mod-admin-full
+Version: 26.359.57285~39d730b
+Depends: libc, luci-base, luci-mod-network, luci-mod-status, luci-mod-system
+Provides: luci-mod-admin-full-any
+Source: feeds/luci/modules/luci-mod-admin-full
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 1
+Description: LuCI Administration - full-featured for full control
+
+Package: luci-mod-network
+Version: 26.359.57285~39d730b
+Depends: libc, luci-base, luci-lib-uqr, rpcd-mod-iwinfo
+Provides: luci-mod-network-any
+Source: feeds/luci/modules/luci-mod-network
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 340972
+Description: LuCI Network Administration
+
+Package: luci-mod-status
+Version: 26.359.57285~39d730b
+Depends: libc, libiwinfo20230701, luci-base, rpcd-mod-iwinfo, ucode>=2026.02.27
+Provides: luci-mod-status-any
+Source: feeds/luci/modules/luci-mod-status
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: x86_64
+Installed-Size: 182073
+Description: LuCI Status Pages
+
+Package: luci-mod-system
+Version: 26.359.57285~39d730b
+Depends: libc, luci-base
+Provides: luci-mod-system-any
+Source: feeds/luci/modules/luci-mod-system
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 78516
+Description: LuCI Administration - Global System Settings
+
+Package: luci-nginx
+Version: 26.359.57285~39d730b
+Depends: libc, luci-app-firewall, luci-app-package-manager, luci-mod-admin-full, luci-proto-ipv6, luci-proto-ppp, luci-theme-bootstrap, nginx, nginx-mod-luci, rpcd-mod-rrdns
+Provides: luci-nginx-any, luci-ssl-nginx=26.359.57285~39d730b
+Source: feeds/luci/collections/luci-nginx
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 1
+Description: Standard OpenWrt set including full admin with ppp support and the default Bootstrap theme
+
+Package: luci-proto-ipv6
+Version: 26.359.57285~39d730b
+Depends: libc
+Provides: luci-proto-ipv6-any
+Source: feeds/luci/protocols/luci-proto-ipv6
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 15289
+Description: Support for DHCPv6/6in4/6to4/6rd/DS-Lite/IPIP6
+
+Package: luci-proto-ppp
+Version: 26.359.57285~39d730b
+Depends: libc
+Provides: luci-proto-ppp-any
+Source: feeds/luci/protocols/luci-proto-ppp
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 15991
+Description: Support for PPP/PPPoE/PPPoA/PPtP
+
+Package: luci-theme-bootstrap
+Version: 26.359.57285~39d730b
+Depends: libc, luci-base, ucode>=2026.02.27
+Provides: luci-theme-bootstrap-any, luci-theme-openwrt=26.359.57285~39d730b
+Source: feeds/luci/themes/luci-theme-bootstrap
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 67605
+Description: Bootstrap Theme (default)
+
+Package: mkf2fs
+Version: 1.17.0-r2
+Depends: libc, libf2fs11
+Provides: mkf2fs-any
+Source: feeds/base/utils/f2fs-tools
+License: GPL-2.0-only
+Section: utils
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/jaegeuk/f2fs-tools.git
+CPE-ID: cpe:/a:f2fs-tools_project:f2fs-tools
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 49604
+Description: Utility for creating a Flash-Friendly File System (F2FS)
+
+Package: mtd
+Version: 30
+Depends: libc, libubox20261127
+Provides: mtd-any
+Source: feeds/base/system/mtd
+License: GPL-2.0+
+Section: utils
+Architecture: x86_64
+Installed-Size: 26986
+Description: This package contains an utility useful to upgrade from other firmware or older OpenWrt releases.
+
+Package: netifd
+Version: 2026.12.23~58202c3d-r1
+Depends: jshn, libc, libnl-tiny1, libubox20261127, libubus20261123, libuci20250120, libudebug, ubus, ubusd, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci, ucode-mod-uloop
+Provides: netifd-any
+Source: feeds/base/network/config/netifd
+License: GPL-2.0
+Section: base
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 303172
+Description: OpenWrt Network Interface Configuration Daemon
+
+Package: nfs-kernel-server-v4
+Version: 3.2.1-r1
+Depends: kmod-fs-nfs, kmod-fs-nfs-v4, kmod-fs-nfsd, libblkid1, libc, libdevmapper, libevent2-core7, libkeyutils1, libnl200, libreadline8, libsqlite3-0, libtirpc, libuuid1, libxml2-16, rpcbind
+Provides: nfs-kernel-server=3.2.1-r1, nfs-kernel-server-v4-any
+Source: feeds/packages/net/nfs-kernel-server
+License: GPL-2.0-or-later
+Section: net
+URL: https://nfs.sourceforge.net/
+CPE-ID: cpe:/a:linux-nfs:nfs-utils
+Architecture: x86_64
+Installed-Size: 696852
+Description: Kernel NFS server with NFSv4.x support
+
+Package: nftables-json
+Version: 1.1.7-r1
+Depends: jansson4, kmod-nft-core, libc, libnftnl11
+Provides: nftables=1.1.7-r1, nftables-json-any
+Source: feeds/base/network/utils/nftables
+License: GPL-2.0
+Section: net
+URL: http://netfilter.org/projects/nftables/
+Architecture: x86_64
+Installed-Size: 1003934
+Description: nftables userspace utility with JSON support
+
+Package: nginx-full
+Version: 1.31.11-r1
+Depends: libc, libopenssl3, libpcre2, libpthread, libxml2-16, nginx-ssl-util>=1.5-r1, zlib
+Provides: nginx=1.31.11-r1, nginx-full-any
+Source: feeds/packages/net/nginx
+License: BSD-2-Clause
+Section: net
+URL: https://nginx.org/
+CPE-ID: cpe:/a:f5:nginx_open_source
+Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
+Architecture: x86_64
+Installed-Size: 1454244
+Description: nginx is an HTTP and reverse proxy server, as well as a mail proxy server, written by Igor Sysoev. This variant is compiled with ALL config selected.
+
+Package: nginx-mod-brotli
+Version: 1.31.11-r1
+Depends: libc, nginx
+Provides: nginx-mod-brotli-any
+Source: feeds/packages/net/nginx
+License: BSD-2-Clause
+Section: net
+URL: https://nginx.org/
+CPE-ID: cpe:/a:f5:nginx_open_source
+Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
+Architecture: x86_64
+Installed-Size: 690742
+Description: Add support for brotli compression module.
+
+Package: nginx-mod-dav-ext
+Version: 1.31.11-r1
+Depends: libc, libxml2-16, nginx
+Provides: nginx-mod-dav-ext-any
+Source: feeds/packages/net/nginx
+License: BSD-2-Clause
+Section: net
+URL: https://nginx.org/
+CPE-ID: cpe:/a:f5:nginx_open_source
+Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
+Architecture: x86_64
+Installed-Size: 22813
+Description: Enable the WebDAV methods PROPFIND OPTIONS LOCK UNLOCK.
+
+Package: nginx-mod-headers-more
+Version: 1.31.11-r1
+Depends: libc, nginx
+Provides: nginx-mod-headers-more-any
+Source: feeds/packages/net/nginx
+License: BSD-2-Clause
+Section: net
+URL: https://nginx.org/
+CPE-ID: cpe:/a:f5:nginx_open_source
+Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
+Architecture: x86_64
+Installed-Size: 21049
+Description: Set and clear input and output headers...more than "add"!
+
+Package: nginx-mod-luci
+Version: 1.31.11-r1
+Depends: libc, nginx, nginx-mod-ubus, uwsgi, uwsgi-luci-support
+Provides: nginx-mod-luci-any
+Source: feeds/packages/net/nginx
+License: BSD-2-Clause
+Section: net
+URL: https://nginx.org/
+CPE-ID: cpe:/a:f5:nginx_open_source
+Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
+Architecture: x86_64
+Installed-Size: 1678
+Description: Support file for LuCI in nginx. Include custom nginx configuration, autostart script for uwsgi.
+
+Package: nginx-mod-stream
+Version: 1.31.11-r1
+Depends: libc, nginx
+Provides: nginx-mod-stream-any
+Source: feeds/packages/net/nginx
+License: BSD-2-Clause
+Section: net
+URL: https://nginx.org/
+CPE-ID: cpe:/a:f5:nginx_open_source
+Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
+Architecture: x86_64
+Installed-Size: 203499
+Description: Add support for NGINX request streaming.
+
+Package: nginx-mod-ubus
+Version: 1.31.11-r1
+Depends: libblobmsg-json20261127, libc, libjson-c5, libubus20261123, nginx
+Provides: nginx-mod-ubus-any
+Source: feeds/packages/net/nginx
+License: BSD-2-Clause
+Section: net
+URL: https://nginx.org/
+CPE-ID: cpe:/a:f5:nginx_open_source
+Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
+Architecture: x86_64
+Installed-Size: 19516
+Description: Enable UBUS api support directly from the server.
+
+Package: nginx-ssl-util
+Version: 1.7-r3
+Depends: libc, libopenssl3, libpcre2, libpthread, libstdcpp6, libubox20261127, libubus20261123, libuci20250120
+Provides: nginx-ssl-util-any
+Source: feeds/packages/net/nginx-util
+Section: net
+Maintainer: Peter Stadler <peter.stadler@student.uibk.ac.at>
+Architecture: x86_64
+Installed-Size: 137102
+Description: Utility that builds dynamically LAN listen directives for Nginx. Furthermore, it manages SSL directives for its server parts and can create corresponding (self-signed) certificates. It uses the PCRE library for performance.
+
+Package: odhcp6c
+Version: 2026.12.11~3f071959-r1
+Depends: libc, libubox20261127, libubus20261123
+Provides: odhcp6c-any
+Source: feeds/base/network/ipv6/odhcp6c
+License: GPL-2.0
+Section: net
+Maintainer: Álvaro Fernández Rojas <noltari@gmail.com>
+Architecture: x86_64
+Installed-Size: 86324
+Description: Embedded DHCPv6-client for OpenWrt
+
+Package: odhcpd-ipv6only
+Version: 2026.12.06~2ff11d6b-r1
+Depends: libc, libjson-c5, libnl-tiny1, libubox20261127, libubus20261123, libuci20250120
+Provides: odhcpd-ipv6only-any
+Source: feeds/base/network/services/odhcpd
+License: GPL-2.0
+Section: net
+Maintainer: Álvaro Fernández Rojas <noltari@gmail.com>
+Architecture: x86_64
+Installed-Size: 129069
+Description: odhcpd is a daemon for serving and relaying IP management protocols to configure clients and downstream routers. It tries to follow the RFC 6204 requirements for IPv6 home routers. This is a variant with support for RA and DHCPv6. It can also be used to relay RA, DHCPv6 and NDP messages between routed (non-bridged) interfaces in case no delegated prefixes are available.
+
+Package: open-vm-tools
+Version: 13.1.10-r1
+Depends: glib2-core, glib2-gmodule, glib2-gobject, glib2-gthread, libc, libdnet, libmspack, libpthread, libtirpc
+Provides: open-vm-tools-any
+Source: feeds/packages/utils/open-vm-tools
+License: LGPL-2.1-or-later
+Section: utils
+URL: https://github.com/vmware/open-vm-tools
+CPE-ID: cpe:/a:vmware:open-vm-tools
+Maintainer: Yuhei OKAWA <tochiro.srchack@gmail.com>
+Architecture: x86_64
+Installed-Size: 1795012
+Description: Open Virtual Machine Tools for VMware guest OS
+
+Package: openssh-sftp-server
+Version: 10.6_p2-r3
+Depends: libc
+Provides: openssh-sftp-server-any
+Source: feeds/packages/net/openssh
+License: BSD-2-Clause BSD-3-Clause ISC
+Section: net
+URL: https://www.openssh.com/
+CPE-ID: cpe:/a:openbsd:openssh
+Maintainer: John Audia <therealgraysky@proton.me>
+Architecture: x86_64
+Installed-Size: 158342
+Description: OpenSSH SFTP server.
+
+Package: openwrt-keyring
+Version: 2025.12.10~f0670054-r1
+Depends: libc
+Provides: lede-keyring=2025.12.10~f0670054-r1, openwrt-keyring-any
+Source: feeds/base/system/openwrt-keyring
+License: GPL-2.0
+Section: base
+URL: https://openwrt.org/docs/guide-user/security/signatures
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: x86_64
+Installed-Size: 214
+Description: The keyring of with the developer using and gpg public keys.
+
+Package: parted
+Version: 3.8-r1
+Depends: libc, libncurses6, libparted, libreadline8
+Provides: parted-any
+Source: feeds/packages/utils/parted
+License: GPL-3.0-or-later
+Section: utils
+CPE-ID: cpe:/a:parted_project:parted
+Maintainer: Oskari Rauta <oskari.rauta@gmail.com>
+Architecture: x86_64
+Installed-Size: 78421
+Description: GNU Parted manipulates partition tables. This is useful for creating space for new operating systems, reorganizing disk usage, copying data on hard disks and disk imaging.
+
+Package: partx-utils
+Version: 2.42.4-r1
+Depends: libblkid1, libc, libsmartcols1
+Provides: partx-utils-any
+Source: feeds/base/utils/util-linux
+License: GPL-2.0-or-later
+Section: utils
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: x86_64
+Installed-Size: 188820
+Description: contains partx, addpart, delpart
+
+Package: ppp
+Version: 2.5.5-r2
+Depends: kmod-ppp, libc
+Provides: ppp-any
+Source: feeds/base/network/services/ppp
+License: BSD-4-Clause
+Section: net
+URL: https://ppp.samba.org/
+CPE-ID: cpe:/a:point-to-point_protocol_project:point-to-point_protocol
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 370375
+Description: This package contains the PPP (Point-to-Point Protocol) daemon.
+
+Package: ppp-mod-pppoe
+Version: 2.5.5-r2
+Depends: kmod-pppoe, libc
+Provides: ppp-mod-pppoe-any
+Source: feeds/base/network/services/ppp
+License: BSD-4-Clause
+Section: net
+URL: https://ppp.samba.org/
+CPE-ID: cpe:/a:point-to-point_protocol_project:point-to-point_protocol
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 31509
+Description: This package contains a PPPoE (PPP over Ethernet) plugin for ppp.
+
+Package: procd
+Version: 2026.12.14~e9c33ebe-r1
+Depends: jshn, libblobmsg-json20261127, libc, libjson-c5, libjson-script20261127, libubox20261127, libubus20261123, libudebug, ubox, ubus, ubusd
+Provides: procd-any
+Source: feeds/base/system/procd
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: x86_64
+Installed-Size: 157569
+Description: OpenWrt system process manager
+
+Package: procd-seccomp
+Version: 2026.12.14~e9c33ebe-r1
+Depends: libc, ucode, ucode-mod-fs
+Provides: procd-seccomp-any
+Source: feeds/base/system/procd
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: x86_64
+Installed-Size: 2959
+Description: OpenWrt process seccomp helper + trace2seccomp
+
+Package: procd-ujail
+Version: 2026.12.14~e9c33ebe-r1
+Depends: libblobmsg-json20261127, libc, libubox20261127, libubus20261123, libuci20250120, libudebug
+Provides: procd-ujail-any
+Source: feeds/base/system/procd
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: x86_64
+Installed-Size: 187004
+Description: OpenWrt process jail helper
+
+Package: r8169-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: r8169-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENSE.r8169
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 149528
+Description: RealTek RTL8169 firmware
+
+Package: rpcbind
+Version: 1.3.1-r1
+Depends: libc, libtirpc, libwrap
+Provides: rpcbind-any
+Source: feeds/packages/net/rpcbind
+License: BSD-3-Clause
+Section: net
+URL: https://sourceforge.net/projects/rpcbind/
+CPE-ID: cpe:/a:rpcbind_project:rpcbind
+Architecture: x86_64
+Installed-Size: 71711
+Description: The rpcbind utility is a server that converts RPC program numbers into universal addresses. It must be running on the host to be able to make RPC calls on a server on that machine. Rpcbind replaces portmap for NFS v2/v3. It has more features, like ipv6 support. Note: Nfs4 only configurations can run without it.
+
+Package: rpcd
+Version: 2026.10.28~469d7852-r1
+Depends: libblobmsg-json20261127, libc, libjson-c5, libubox20261127, libubus20261123, libuci20250120
+Provides: rpcd-any
+Source: feeds/base/system/rpcd
+License: ISC
+Section: utils
+Architecture: x86_64
+Installed-Size: 53695
+Description: This package provides the UBUS RPC backend server to expose various functionality to frontend programs via JSON-RPC.
+
+Package: rpcd-mod-file
+Version: 2026.10.28~469d7852-r1
+Depends: libc, libubox20261127, libubus20261123, rpcd
+Provides: rpcd-mod-file-any
+Source: feeds/base/system/rpcd
+License: ISC
+Section: utils
+Architecture: x86_64
+Installed-Size: 17102
+Description: Provides ubus calls for file and directory operations.
+
+Package: rpcd-mod-iwinfo
+Version: 2026.10.28~469d7852-r1
+Depends: libc, libiwinfo20230701>=2023.01.21, libubox20261127, libubus20261123, rpcd
+Provides: rpcd-mod-iwinfo-any
+Source: feeds/base/system/rpcd
+License: ISC
+Section: utils
+Architecture: x86_64
+Installed-Size: 16016
+Description: Provides ubus calls for accessing iwinfo data.
+
+Package: rpcd-mod-luci
+Version: 20261212-r1
+Depends: libc, libnl-tiny1, libubox20261127, libubus20261123, rpcd
+Provides: rpcd-mod-luci-any
+Source: feeds/luci/libs/rpcd-mod-luci
+License: Apache-2.0
+Section: libs
+Architecture: x86_64
+Installed-Size: 31854
+Description: Provides LuCI backend ubus RPC operations.
+
+Package: rpcd-mod-rrdns
+Version: 20170710
+Depends: libc, libubox20261127, libubus20261123, rpcd
+Provides: rpcd-mod-rrdns-any
+Source: feeds/luci/libs/rpcd-mod-rrdns
+License: Apache-2.0
+Section: libs
+Architecture: x86_64
+Installed-Size: 8303
+Description: Provides rapid mass reverse DNS lookup functionality.
+
+Package: rpcd-mod-ucode
+Version: 2026.10.28~469d7852-r1
+Depends: libc, libubox20261127, libubus20261123, libucode20261009, rpcd
+Provides: rpcd-mod-ucode-any
+Source: feeds/base/system/rpcd
+License: ISC
+Section: utils
+Architecture: x86_64
+Installed-Size: 18695
+Description: Allows implementing plugins using ucode scripts.
+
+Package: rsync
+Version: 3.5.2-r2
+Depends: libacl, libattr, libc, libpopt0, libxxhash, zlib
+Provides: rsync-any
+Source: feeds/packages/net/rsync
+License: GPL-3.0-or-later
+Section: net
+URL: https://rsync.samba.org/
+CPE-ID: cpe:/a:samba:rsync
+Maintainer: Maxim Storchak <m.storchak@gmail.com>
+Architecture: x86_64
+Installed-Size: 612151
+Description: rsync is a program that allows files to be copied to and from remote machines in much the same way as rcp. It has many more options than rcp, and uses the rsync remote-update protocol to greatly speed up file transfers when the destination file already exists. The rsync remote-update protocol allows rsync to transfer just the differences between two sets of files across the network link.
+
+Package: rsyncd
+Version: 3.5.2-r2
+Depends: libc, rsync
+Provides: rsyncd-any
+Source: feeds/packages/net/rsync
+License: GPL-3.0-or-later
+Section: net
+URL: https://rsync.samba.org/
+CPE-ID: cpe:/a:samba:rsync
+Maintainer: Maxim Storchak <m.storchak@gmail.com>
+Architecture: x86_64
+Installed-Size: 1635
+Description: rsyncd is a configuration file and initscript to utilize rsync as a daemon. It uses the same binary as rsync.
+
+Package: samba4-libs
+Version: 4.25.4-r1
+Depends: attr, libc, libcap, libgnutls, libopenssl3, libpopt0, libreadline8, libtasn1, libtirpc, liburing, libuuid1, zlib
+Provides: samba4-libs-any
+Source: feeds/packages/net/samba4
+License: GPL-3.0-only
+Section: net
+URL: https://www.samba.org/
+CPE-ID: cpe:/a:samba:samba
+Architecture: x86_64
+Installed-Size: 29728505
+Description: Samba 4.25.4 libs
+
+Package: samba4-server
+Version: 4.25.4-r1
+Depends: libc, samba4-libs
+Provides: samba4-server-any
+Source: feeds/packages/net/samba4
+License: GPL-3.0-only
+Section: net
+URL: https://www.samba.org/
+CPE-ID: cpe:/a:samba:samba
+Architecture: x86_64
+Installed-Size: 214577
+Description: installs: smbd (nmbd) smbpasswd pdbedit testparm (nmblookup) (smbcacls sharesec) (samba samba-tool ntlm_auth samba-gpupdate samba_dnsupdate samba_kcc samba_spnupdate samba_upgradedns samba_downgrade_db) This provides the basic fileserver service and is the minimum needed to serve file shares. HINT: https://fitzcarraldoblog.wordpress.com/2016/10/17/a-correct-method-of-configuring-samba-for-browsing-smb-shares-in-a-home-network/
+
+Package: terminfo
+Version: 6.6.20260801-r2
+Depends: libc
+Provides: terminfo-any
+Source: feeds/base/libs/ncurses
+License: MIT
+Section: libs
+URL: https://www.gnu.org/software/ncurses/
+CPE-ID: cpe:/a:gnu:ncurses
+Architecture: x86_64
+Installed-Size: 36611
+Description: Terminal Info Database (ncurses)
+
+Package: ubox
+Version: 2026.12.12~e3465c53-r1
+Depends: libc, libubox20261127, libubus20261123, libuci20250120, ubus, ubusd
+Provides: ubox-any
+Source: feeds/base/system/ubox
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: x86_64
+Installed-Size: 37126
+Description: OpenWrt system helper toolbox
+
+Package: ubus
+Version: 2026.11.23~faa929a7-r1
+Depends: libblobmsg-json20261127, libc, libubus20261123, ubusd
+Provides: ubus-any
+Source: feeds/base/system/ubus
+License: LGPL-2.1
+Section: base
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 12666
+Description: OpenWrt RPC client utility
+
+Package: ubusd
+Version: 2026.11.23~faa929a7-r1
+Depends: libblobmsg-json20261127, libc, libubox20261127
+Provides: ubusd-any
+Source: feeds/base/system/ubus
+License: LGPL-2.1
+Section: base
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 26715
+Description: OpenWrt RPC daemon
+
+Package: uci
+Version: 2026.03.12~74f6277a-r1
+Depends: libc, libuci20250120
+Provides: uci-any
+Source: feeds/base/system/uci
+License: LGPL-2.1
+Section: base
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 17391
+Description: Utility for the Unified Configuration Interface (UCI)
+
+Package: uclient-fetch
+Version: 2026.12.14~33d346a8-r2
+Depends: libc, libuclient20201210
+Provides: uclient-fetch-any, wget-any
+Source: feeds/base/libs/uclient
+License: ISC
+Section: net
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 17733
+Description: Tiny wget replacement using libuclient
+
+Package: ucode
+Version: 2026.12.13~fda347dd-r1
+Depends: libc, libucode20261009
+Provides: ucode-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Architecture: x86_64
+Installed-Size: 58448
+Description: ucode is a tiny script interpreter featuring an ECMAScript oriented script language and Jinja-inspired templating.
+
+Package: ucode-mod-digest
+Version: 2026.12.13~fda347dd-r1
+Depends: libc, ucode
+Provides: ucode-mod-digest-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Architecture: x86_64
+Installed-Size: 49849
+Description: The digest module allows ucode scripts to use libmd digests.
+
+Package: ucode-mod-fs
+Version: 2026.12.13~fda347dd-r1
+Depends: libc, ucode
+Provides: ucode-mod-fs-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Architecture: x86_64
+Installed-Size: 28525
+Description: The filesystem plugin module allows interaction with the local file system.
+
+Package: ucode-mod-html
+Version: 1
+Depends: libc, libucode20261009
+Provides: ucode-mod-html-any
+Source: feeds/luci/contrib/package/ucode-mod-html
+License: ISC
+Section: utils
+Architecture: x86_64
+Installed-Size: 62639
+Description: ucode HTML utility library
+
+Package: ucode-mod-log
+Version: 2026.12.13~fda347dd-r1
+Depends: libc, libubox20261127, ucode
+Provides: ucode-mod-log-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Architecture: x86_64
+Installed-Size: 8758
+Description: The log plugin module provides access to the syslog and libubox ulog APIs.
+
+Package: ucode-mod-ubus
+Version: 2026.12.13~fda347dd-r1
+Depends: libblobmsg-json20261127, libc, libubus20261123, ucode
+Provides: ucode-mod-ubus-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Architecture: x86_64
+Installed-Size: 33591
+Description: The ubus module allows ucode template scripts to enumerate and invoke ubus procedures.
+
+Package: ucode-mod-uci
+Version: 2026.12.13~fda347dd-r1
+Depends: libc, libuci20250120, ucode
+Provides: ucode-mod-uci-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Architecture: x86_64
+Installed-Size: 15886
+Description: The uci module allows templates to read and modify uci configuration.
+
+Package: ucode-mod-uloop
+Version: 2026.12.13~fda347dd-r1
+Depends: libc, libubox20261127, ucode
+Provides: ucode-mod-uloop-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Architecture: x86_64
+Installed-Size: 20392
+Description: The uloop module allows ucode scripts to interact with OpenWrt uloop event loop implementation.
+
+Package: urandom-seed
+Version: 3
+Depends: getrandom, libc
+Provides: urandom-seed-any
+Source: feeds/base/system/urandom-seed
+License: GPL-2.0-only
+Section: base
+URL: https://openwrt.org/
+Architecture: x86_64
+Installed-Size: 1400
+Description: /etc/urandom.seed handling for OpenWrt
+
+Package: urngd
+Version: 2025.10.03~f17e33d9-r1
+Depends: libc, libubox20261127
+Provides: urngd-any
+Source: feeds/base/system/urngd
+License: GPL-2.0 BSD-3-Clause
+Section: utils
+Architecture: x86_64
+Installed-Size: 18010
+Description: urngd is OpenWrt's micro non-physical true random number generator based on timing jitter. Using the Jitter RNG core, the rngd provides an entropy source that feeds into the Linux /dev/random device if its entropy runs low. It updates the /dev/random entropy estimator such that the newly provided entropy unblocks /dev/random. The seeding of /dev/random also ensures that /dev/urandom benefits from entropy. Especially during boot time, when the entropy of Linux is low, the Jitter RNGd provides a source of sufficient entropy.
+
+Package: usign
+Version: 2025.10.03~c4c72b1b-r1
+Depends: libc, libubox20261127
+Provides: usign-any
+Source: feeds/base/system/usign
+License: ISC
+Section: base
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 21360
+Description: OpenWrt signature verification utility
+
+Package: ustp
+Version: 2026.10.28~1be05eb1-r2
+Depends: libc, libubox20261127, libubus20261123
+Provides: ustp-any
+Source: feeds/base/network/services/ustp
+License: GPL-2.0
+Section: net
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 46912
+Description: OpenWrt STP/RSTP daemon
+
+Package: uwsgi
+Version: 2.0.30-r1
+Depends: libc, libcap, libpcre2, libuuid1
+Provides: uwsgi-any
+Source: feeds/packages/net/uwsgi
+License: GPL-2.0-or-later
+Section: net
+URL: https://uwsgi-docs.readthedocs.io/en/latest/
+CPE-ID: cpe:/a:unbit:uwsgi
+Maintainer: Christian Marangi <ansuelsmth@gmail.com>
+Architecture: x86_64
+Installed-Size: 1116717
+Description: The uWSGI project (to be used together with nginx or nginx-ssl).
+
+Package: uwsgi-cgi-plugin
+Version: 2.0.30-r1
+Depends: libc, uwsgi
+Provides: uwsgi-cgi-plugin-any
+Source: feeds/packages/net/uwsgi
+License: GPL-2.0-or-later
+Section: net
+CPE-ID: cpe:/a:unbit:uwsgi
+Maintainer: Christian Marangi <ansuelsmth@gmail.com>
+Architecture: x86_64
+Installed-Size: 23373
+Description: The CGI plugin for the uWSGI project.
+
+Package: uwsgi-luci-support
+Version: 2.0.30-r1
+Depends: libc, uwsgi, uwsgi-cgi-plugin, uwsgi-syslog-plugin
+Provides: uwsgi-luci-support-any
+Source: feeds/packages/net/uwsgi
+License: GPL-2.0-or-later
+Section: net
+CPE-ID: cpe:/a:unbit:uwsgi
+Maintainer: Christian Marangi <ansuelsmth@gmail.com>
+Architecture: x86_64
+Installed-Size: 2577
+Description: Support files for LuCI on Nginx
+
+Package: uwsgi-syslog-plugin
+Version: 2.0.30-r1
+Depends: libc, uwsgi
+Provides: uwsgi-syslog-plugin-any
+Source: feeds/packages/net/uwsgi
+License: GPL-2.0-or-later
+Section: net
+CPE-ID: cpe:/a:unbit:uwsgi
+Maintainer: Christian Marangi <ansuelsmth@gmail.com>
+Architecture: x86_64
+Installed-Size: 4320
+Description: The Syslog plugin for the uWSGI project.
+
+Package: video-support
+Version: 3
+Depends: libblobmsg-json20261127, libc, libubox20261127, procd
+Provides: video-support-any
+Source: feeds/base/system/hardware-support
+License: GPL-2.0-only
+Section: hardware
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: x86_64
+Installed-Size: 7775
+Description: Feature gate for display and video devices. Allocates the video and video-capture groups and installs the hotplug rules which put the DRM character devices and the DMA-BUF heaps into video. A uevent carries no device capabilities, so a V4L2 node is created without a group and handed to v4l-id, which asks the driver and moves it into video-capture when it can capture video, or into video when it cannot. A stateless codec is therefore reachable by a media player holding video, while a camera or an HDMI receiver needs video-capture. A node whose capabilities could not be established stays owned by root, so a failure costs a working decoder rather than exposing a camera.
+
+Package: wget-ssl
+Version: 1.25.0-r5
+Depends: libc, libopenssl3, libpcre2, librt, zlib
+Provides: wget=1.25.0-r5, wget-any, wget-ssl-any
+Source: feeds/packages/net/wget
+License: GPL-3.0-or-later
+Section: net
+URL: https://www.gnu.org/software/wget/index.html
+CPE-ID: cpe:/a:gnu:wget
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: x86_64
+Installed-Size: 548282
+Description: Wget is a network utility to retrieve files from the Web using http and ftp, the two most widely used Internet protocols. It works non-interactively, so it will work in the background, after having logged off. The program supports recursive retrieval of web-authoring pages as well as ftp sites -- you can use wget to make mirrors of archives and home pages or to travel the Web like a WWW robot. This package is built with SSL support.
+
+Package: yq
+Version: 4.54.3-r1
+Depends: libc
+Provides: yq-any
+Source: feeds/packages/utils/yq
+License: MIT
+Section: utils
+URL: https://mikefarah.gitbook.io/yq/
+Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
+Architecture: x86_64
+Installed-Size: 30252941
+Description: The aim of the project is to be the jq or sed of yaml files.
+
+Package: zlib
+Version: 2.3.3-r2
+Depends: libc
+Provides: zlib-any
+Source: feeds/base/libs/zlib
+License: Zlib
+Section: libs
+URL: https://github.com/zlib-ng/zlib-ng
+CPE-ID: cpe:/a:zlib-ng:zlib-ng
+Architecture: x86_64
+Installed-Size: 176179
+Description: zlib is a lossless data-compression library. This package builds zlib-ng with the zlib-compatible API and ABI. This package includes the shared library.
+
+Package: zoneinfo-asia
+Version: 2026f-r1
+Depends: libc, zoneinfo-core
+Provides: zoneinfo-asia-any
+Source: feeds/packages/utils/zoneinfo
+License: Unlicense
+Section: utils
+Maintainer: Vladimir Ulrich <admin@evl.su>
+Architecture: x86_64
+Installed-Size: 92293
+Description: Zone Information (Asia)
+
+Package: zoneinfo-core
+Version: 2026f-r1
+Depends: libc
+Provides: zoneinfo-core-any
+Source: feeds/packages/utils/zoneinfo
+License: Unlicense
+Section: utils
+Maintainer: Vladimir Ulrich <admin@evl.su>
+Architecture: x86_64
+Installed-Size: 56568
+Description: Zone Information (core)
+
