@@ -1,2 +1,2 @@
-src-git packages https://github.com/openwrt/packages.git^6660c30523693f7c229b70366b642b6d54fa2082
-src-git luci https://github.com/openwrt/luci.git^39d730bd1e6a32f8503e93ae5248e7ffdb13b86c
+src-git packages https://github.com/openwrt/packages.git^5807154b1215d46084f94a30aed4d8453b81112c
+src-git luci https://github.com/openwrt/luci.git^28ad5ea43adf49915dfa33cd6c1722421c9addfc
