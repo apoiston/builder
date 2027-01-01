@@ -14,14 +14,17 @@ on:
         type: string
         default: '15'
 
-  schedule:
-    - cron: "30 19 * * 6"
+  workflow_run:
+    workflows: ["Build"]
+    types:
+      - completed
 
 jobs:
   delete-deployments:
     name: Delete deployments
     runs-on: ubuntu-latest
-          
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+
     steps:
       - name: Delete deployments
         uses: apoiston/actions@cleaner
@@ -29,12 +32,14 @@ jobs:
           cloudflare_account_id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           cloudflare_api_token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           project_name: initpackages initextra
-          enable_delete_deployments: true 
+          enable_delete_preview: true
+          enable_delete_deployments: true
           delete_deployments_days: ${{ inputs.delete_deployments_days || '15' }}
 
   delete-releases:
     name: Delete releases
     runs-on: ubuntu-latest
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
     permissions:
       contents: write
 

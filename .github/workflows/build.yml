@@ -153,17 +153,3 @@ jobs:
           force_orphan: true
           keep_files: false
           disable_nojekyll: true
-
-  clean:
-    needs: deploy
-    name: Clean
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Delete deployments
-        uses: apoiston/actions@cleaner
-        with:
-          cloudflare_account_id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          cloudflare_api_token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          project_name: initpackages initextra
-          enable_delete_preview: true
