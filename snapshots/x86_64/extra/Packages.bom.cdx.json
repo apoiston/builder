@@ -1,0 +1,45 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.4",
+  "serialNumber": "urn:uuid:7f1a2b76-91b2-54de-8f82-eeac5d403428",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2027-01-02T09:52:01+08:00"
+  },
+  "components": [
+    {
+      "name": "luci-app-nikki",
+      "version": "1.27.0-r1",
+      "type": "application"
+    },
+    {
+      "name": "luci-i18n-nikki-zh-cn",
+      "version": "26.346.40537~2f47af5",
+      "type": "application"
+    },
+    {
+      "name": "mihomo",
+      "version": "1.19.36",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL3.0+"
+          }
+        }
+      ]
+    },
+    {
+      "name": "nikki",
+      "version": "2026.12.12-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL3.0+"
+          }
+        }
+      ]
+    }
+  ]
+}
